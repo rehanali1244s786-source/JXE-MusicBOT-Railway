@@ -1,0 +1,13 @@
+requests
+pycryptodome>=3.20
+protobuf-decoder==0.4.0
+flask
+yt-dlp[default]>=2026.3.17
+aiohttp
+edge-tts
+google-play-scraper
+colorama
+waitress>=3.0.2
+cryptography>=44
+
+ytmusicapi>=1.12,<2

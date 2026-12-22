@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JXE · Music Bot</title><link rel="stylesheet" href="/static/style.css"><script src="/static/app.js" defer></script></head>
+<body>
+<header><a href="/" aria-label="JXE Music Bot home"><span class="logo"><i></i><i></i><i></i><i></i></span>JXE <span>Music Bot</span></a><button id="lock" hidden>Lock dashboard</button></header>
+<main>
+<section id="login">
+<div class="art" aria-hidden="true"><div class="record"><div class="label">JXE<br><small>STEREO</small></div></div><div class="caption">JXE AUDIO &nbsp; / &nbsp; 01</div></div>
+<form id="unlock" method="post"><small>PRIVATE ACCESS</small><h1>Bot dashboard</h1><p>Sign in to manage your music bot accounts.</p>
+<label for="key">Admin key</label><input type="password" id="key" autocomplete="current-password" placeholder="Enter your admin key" required><button class="primary">Unlock dashboard &nbsp; →</button><p class="error" id="loginError" role="alert"></p></form>
+</section>
+<section id="panel" hidden>
+<small>CONTROL ROOM</small><h1>Bot accounts</h1><p>Invite a bot to your squad. Try <code>/test</code> for 8 seconds of audio, then <code>/play Low Fade Karan Aujla</code>. If silent, try <code>/test short</code> and check <code>/status</code>.</p>
+<div class="grid">
+<form id="add" method="post"><h2>Add account</h2><label for="uid">Bot account UID</label><input id="uid" inputmode="numeric" pattern="[1-9][0-9]{0,19}" maxlength="20" placeholder="Numeric UID" required autocomplete="off">
+<label for="password">Account password</label><input id="password" type="password" autocomplete="off" maxlength="512" placeholder="Guest account password" required>
+<button class="primary">+ &nbsp; Add &amp; connect</button><p class="note">Use only a bot account you own. Passwords are encrypted on the server.</p></form>
+<article><div class="row"><h2>Saved accounts</h2><button id="refresh">↻ Refresh</button></div><p id="summary"></p><div id="list"></div></article>
+</div><p id="notice" role="status"></p></section>
+</main><footer>JXE &nbsp; / &nbsp; MUSIC BOT</footer>
+</body></html>
